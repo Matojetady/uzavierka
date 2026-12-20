@@ -1,0 +1,24 @@
+[build-system]
+requires = ["briefcase"]
+build-backend = "briefcase.backends.ios"
+
+[project]
+name = "uzavierka"
+version = "0.1.0"
+description = "Pokladnicna uzavierka v EUR pre iPhone"
+requires-python = ">=3.10"
+dependencies = [
+    "toga>=0.4.5",
+]
+
+[tool.briefcase]
+project_name = "uzavierka"
+bundle = "sk.elextronic"
+version = "0.1.0"
+url = "https://example.com"
+license = "MIT"
+license-files = []
+
+[tool.briefcase.app.uzavierka]
+formal_name = "Uzávierka"
+sources = ["src/uzavierka"]

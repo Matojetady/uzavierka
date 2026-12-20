@@ -1,0 +1,300 @@
+Date/Time:       2026-12-20 23:00:11 
+Command line:    C:\dev\uzavierkaV1\.venv\Lib\site-packages\briefcase\__main__.py dev --log
+
+OS Release:      Windows 10
+OS Version:      10.0.19045
+Architecture:    AMD64
+Platform:        Windows-10-10.0.19045-SP0
+
+Python exe:      C:\dev\uzavierkaV1\.venv\Scripts\python.exe
+Python version:  3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]
+Virtual env:     True
+Conda env:       False
+
+Briefcase:       0.4.8
+Target platform: windows
+Target format:   app
+
+Environment Variables:
+	ACSVCPORT=17532
+	ALLUSERSPROFILE=C:\ProgramData
+	AMDRMPATH=C:\Program Files\AMD\RyzenMaster\
+	ANALYZED_BODIES_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6MGM3YmJjMTQwNGIyNGIyNzg3NDczZWI5MDI2OTIyOTItMS4wLjA
+	APPDATA=C:\Users\elexa\AppData\Roaming
+	AUTH_URL=https://developer.api.autodesk.com/authentication/v2/token
+	AUTINSTLOG=C:\ProgramData\Siemens\Automation\Logfiles\Setup\
+	CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_6952_MGRNHXVFYIPOHAHC
+	CLIENT_ID=2R8AAW2jDdjVbNlqfLOkvLbC8KGilCsErGXuJJWuKRYbbNKB
+	CODELLDB_LAUNCH_CONNECT_FILE=c:\Users\elexa\AppData\Roaming\Code\User\workspaceStorage\46e06b2e6a20a90a197988fb76c572e9\vadimcn.vscode-lldb\rpcaddress.txt
+	COLLECTION_ID=cHJvcGRlZmNvbH4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXY
+	COLORTERM=truecolor
+	COMMONPROGRAMFILES=C:\Program Files\Common Files
+	COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+	COMMONPROGRAMW6432=C:\Program Files\Common Files
+	COMPUTERNAME=MATOPC
+	COMSPEC=C:\WINDOWS\system32\cmd.exe
+	COPILOT_DEBUG_NONCE=9724743ce59bca00b22c0e186deb312c
+	DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+	ESET_OPTIONS=                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+	FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer
+	FPS_BROWSER_USER_PROFILE_STRING=Default
+	GIT_ASKPASS=********************
+	GRAPH_API_V3=********************
+	HOMEDRIVE=C:
+	HOMEPATH=\Users\elexa
+	LANG=en_US.UTF-8
+	LOCALAPPDATA=C:\Users\elexa\AppData\Local
+	LOCATION_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6M2Q1MmQ2OTU3OTVlNGM4NWIxZWM2YjFlNjZiOGYwNWEtMS4wLjA
+	LOGONSERVER=\\MATOPC
+	MAGENVFABRICATIONPATH=C:/Users/elexa/AppData/Local/Autodesk/webdeploy/production/61bf25b220a2d0307c84c301e65a59ac225d9a1e/Applications/Fabrication
+	MAGQTPLUGINPATH=plugins
+	MATERIAL_CO2E_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6NDUwMmNmOWM4ZDU2NDkwY2I4MDE0MWFiYWE1Zjk2NmUtMS4wLjA
+	MEDIT_CHITUBOX_BASIC_BRIDGE=C:\Program Files\CHITUBOX  V1.9.4
+	MFG_COE2_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6ZTVjMWFlOTZjYzkxNDM0OWI0MDUwNDRkMmU5ZTNlNGQtMS4wLjA
+	MFG_METHOD_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6OGI3ZDFjMGM5ZjFiNDA4MGFiMDUxMDdkODg4MTg4YzEtMS4wLjA
+	MFG_TYPE_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6NGJlNTI2OGRjZDY4NDc4MzgzNTA0MDU0MjdmM2ZiYWQtMS4wLjA
+	MSI_MATERIAL_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6NjJjNjk1OWMwYzY2NDdjMmJiYmZiZjJkZWFmZmFiOTYtMS4wLjA
+	NUMBER_OF_PROCESSORS=16
+	ONEDRIVE=C:\Users\elexa\OneDrive - Žilinská univerzita v Žiline
+	ONEDRIVECOMMERCIAL=C:\Users\elexa\OneDrive - Žilinská univerzita v Žiline
+	OS=Windows_NT
+	PATH=c:\Users\elexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win32-x64\tools\pyocd;;c:\Users\elexa\.vscode\extensions\arm.cmsis-csolution-1.74.0-win32-x64\tools\cmsis-toolbox\bin;c:\Users\elexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win32-x64\tools\pyocd;c:\Users\elexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win32-x64\tools\gdb\bin;c:\Users\elexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win32-x64\tools\ctrace;c:\Users\elexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win32-x64\tools\pyts;c:\Users\elexa\.vscode\extensions\vadimcn.vscode-lldb-1.12.2\bin;C:/Users/elexa/AppData/Local/Autodesk/WEBDEP~1/PRODUC~1/61BF25~1/APPLIC~1/FABRIC~1;C:\Program Files (x86)\SIEMENS\SIMATIC.NET\SimNetCom;C:\Program Files (x86)\Siemens\Automation\SCADA-RT_V11\WinCC\Bin;C:\Program Files\Common Files\Siemens\Automation\Simatic OAM\bin;C:\Program Files (x86)\Common Files\Siemens\Bin;C:\Program Files (x86)\Common Files\Siemens\CommonArchiving;C:\Program Files (x86)\Common Files\Siemens\ACE\Bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Mitov\Visuino;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MATLAB\R2024a\runtime\win64;C:\Program Files\MATLAB\R2024a\bin;C:\Program Files\MATLAB\R2022b\runtime\win64;C:\Program Files\MATLAB\R2022b\bin;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Program Files (x86)\Microsoft SQL Server\Client SDK\ODBC\110\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\120\DTS\Binn\;C:\Program Files (x86)\Siemens\Automation\SCADA-RT_V11\WinCC\Interfaces;C:\Program Files (x86)\Common Files\Siemens\;C:\Program Files (x86)\Common Files\Siemens\Interfaces;C:\Program Files (x86)\Common Files\Siemens\ACE\Interfaces;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\Binn\ManagementStudio\;C:\Program Files\Git\cmd;C:\msys64\ucrt64\bin;C:\Users\elexa\AppData\Local\Microsoft\WindowsApps;C:\Users\elexa\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\elexa\.dotnet\tools;C:\Program Files\Processing\;C:\msys64\ucrt64\bin;C:\Users\elexa\AppData\Local\Python\bin;C:\Users\elexa\AppData\Local\Programs\Ollama;c:\Users\elexa\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\elexa\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim
+	PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+	PROCESSOR_ARCHITECTURE=AMD64
+	PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 1 Stepping 1, AuthenticAMD
+	PROCESSOR_LEVEL=23
+	PROCESSOR_REVISION=0101
+	PROGRAMDATA=C:\ProgramData
+	PROGRAMFILES=C:\Program Files
+	PROGRAMFILES(X86)=C:\Program Files (x86)
+	PROGRAMW6432=C:\Program Files
+	PROMPT=$P$G
+	PSMODULEPATH=C:\Users\elexa\OneDrive - Žilinská univerzita v Žiline\Dokumenty\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\PowerShell\Modules\
+	PT7HOME=C:\Program Files\Cisco Packet Tracer 7.2.1
+	PUBLIC=C:\Users\Public
+	PYDEVD_USE_FRAME_EVAL=NO
+	PYTHONSTARTUP=c:\Users\elexa\AppData\Roaming\Code\User\workspaceStorage\46e06b2e6a20a90a197988fb76c572e9\ms-python.python\pythonrc.py
+	QTWEBENGINE_CHROMIUM_FLAGS= --log-severity=disabled --disable-pinch --disable-features=HardwareMediaKeyHandling  --ignore-gpu-blocklist  --disable-threaded-scrolling  --no-proxy-server Fusion360
+	QTWEBENGINE_REMOTE_DEBUGGING=9766
+	QT_D3DCREATE_MULTITHREADED=1
+	QT_D3D_NO_FLIP=1
+	QT_DEVICE_PIXEL_RATIO=auto
+	QT_OPENGL_BUGLIST=C:/Users/elexa/AppData/Local/Autodesk/webdeploy/production/61bf25b220a2d0307c84c301e65a59ac225d9a1e/Neutron/UI/Base/Resources/QtGPUDriverBlacklist.json
+	RELEASE_STAGE=production
+	RLSSVCPORT=22112
+	SESSIONNAME=Console
+	SIMATIC_OAM=C:\Program Files\Common Files\Siemens\Automation\Simatic OAM
+	SIMATIC_OAM_DATA=C:\ProgramData\Siemens\Automation\Simatic OAM
+	SSL_CERT_FILE=C:\Users\elexa\AppData\Local\Autodesk\webdeploy\production\61bf25b220a2d0307c84c301e65a59ac225d9a1e\certs.pem
+	STM32CUBEMX_PATH=C:\Program Files\STMicroelectronics\STM32Cube\STM32CubeMX
+	SYNHUB_CONFIG_PATH=C:\Users\elexa\AppData\Roaming\Autodesk\Synergy;NO_DEFAULT
+	SYSTEMDRIVE=C:
+	SYSTEMROOT=C:\WINDOWS
+	TCL_LIBRARY=C:/Users/elexa/AppData/Local/Autodesk/webdeploy/production/61bf25b220a2d0307c84c301e65a59ac225d9a1e/Python/tcl/tcl8.6
+	TEMP=C:\Users\elexa\AppData\Local\Temp
+	TERM_PROGRAM=vscode
+	TERM_PROGRAM_VERSION=1.150.0
+	TK_LIBRARY=C:/Users/elexa/AppData/Local/Autodesk/webdeploy/production/61bf25b220a2d0307c84c301e65a59ac225d9a1e/Python/tcl/tk8.6
+	TMP=C:\Users\elexa\AppData\Local\Temp
+	TOTAL_BODIES_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6Y2RjZWYxZmQ5ZTdlNDljNjk0YThlOTI2Zjc5ZmY2NTMtMS4wLjA
+	TOTAL_CO2E_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6ZDU3M2JmZTFlZGUzNGE4OGI0ZTU3MzA4NWRjMjM0NWUtMS4wLjA
+	TRANSPORT_CO2E_ID=cHJvcGRlZn4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0J-MlI4QUFXMmpEZGpWYk5scWZMT2t2TGJDOEtHaWxDc0VyR1h1SkpXdUtSWWJiTktCfkVtaXNzaW9uc19kZXZ-cGFyYW1ldGVycy4yUjhBQVcyakRkalZiTmxxZkxPa3ZMYkM4S0dpbENzRXJHWHVKSld1S1JZYmJOS0I6OTAxOTdiNmI3ZmQ2NDZmZjkwN2EwMDFhOTg4OTBmMTQtMS4wLjA
+	ULTRAMON_LANGDIR=C:\Program Files\UltraMon\Resources\en
+	USERDOMAIN=MATOPC
+	USERDOMAIN_ROAMINGPROFILE=MATOPC
+	USERNAME=Deskop
+	USERPROFILE=C:\Users\elexa
+	VSCODE_A11Y_MODE=0
+	VSCODE_GIT_ASKPASS_EXTRA_ARGS=********************
+	VSCODE_GIT_ASKPASS_MAIN=********************
+	VSCODE_GIT_ASKPASS_NODE=********************
+	VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-5b8690a60e-sock
+	VSCODE_INJECTION=1
+	VSCODE_NONCE=77e4dd48-dcd2-41e3-9267-89d5520432b3
+	VSCODE_STABLE=1
+	VXIPNPPATH=C:\Program Files (x86)\IVI Foundation\VISA\
+	VXIPNPPATH64=C:\Program Files\IVI Foundation\VISA\
+	WINDIR=C:\WINDOWS
+	__PSLOCKDOWNPOLICY=0
+
+pyproject.toml:
+[build-system]
+requires = ["briefcase"]
+build-backend = "briefcase.backends.ios"
+
+[project]
+name = "uzavierka"
+version = "0.1.0"
+description = "Pokladnicna uzavierka v EUR pre iPhone"
+requires-python = ">=3.10"
+dependencies = [
+    "toga>=0.4.5",
+]
+
+[tool.briefcase]
+project_name = "uzavierka"
+bundle = "sk.elextronic"
+version = "0.1.0"
+url = "https://example.com"
+license = "MIT"
+license-files = []
+
+[tool.briefcase.app.uzavierka]
+formal_name = "Uzávierka"
+sources = ["src/uzavierka"]
+
+Briefcase Log:
+[23:00:11]                                                                                                                                                                dev.py:307
+           [uzavierka] Activating dev environment...                                                                                                                      dev.py:307
+                                                                                                                                                                          dev.py:343
+           [uzavierka] Starting in dev mode...                                                                                                                            dev.py:343
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\dev\uzavierkaV1\.briefcase\uzavierka\venv-dev.cp314-win_amd64\Scripts\python.exe' -c 'import runpy,                                         subprocess.py:845
+           sys;sys.path.pop(0);sys.argv.extend([]);runpy.run_module("uzavierka", run_name="__main__", alter_sys=True)'                                                              
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\elexa                                                                                                                                  subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     PYTHONPATH=C:\dev\uzavierkaV1\src                                                                                                               subprocess.py:845
+           >>>     PYTHONMALLOC=default                                                                                                                            subprocess.py:845
+           >>>     PYTHONUNBUFFERED=1                                                                                                                              subprocess.py:845
+           >>>     PYTHONDEVMODE=1                                                                                                                                 subprocess.py:845
+           >>>     PYTHONUTF8=1                                                                                                                                    subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           PATH=C:\dev\uzavierkaV1\.briefcase\uzavierka\venv-dev.cp314-win_amd64\Scripts;c:\Users\elexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win32-                  
+           x64\tools\pyocd;;c:\Users\elexa\.vscode\extensions\arm.cmsis-csolution-1.74.0-win32-x64\tools\cmsis-toolbox\bin;c:\Users\elexa\.vscode\extensions\arm.v                  
+           scode-cmsis-debugger-1.12.0-win32-x64\tools\pyocd;c:\Users\elexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win32-x64\tools\gdb\bin;c:\Users\e                  
+           lexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win32-x64\tools\ctrace;c:\Users\elexa\.vscode\extensions\arm.vscode-cmsis-debugger-1.12.0-win3                  
+           2-x64\tools\pyts;c:\Users\elexa\.vscode\extensions\vadimcn.vscode-lldb-1.12.2\bin;C:/Users/elexa/AppData/Local/Autodesk/WEBDEP~1/PRODUC~1/61BF25~1/APPL                  
+           IC~1/FABRIC~1;C:\Program Files (x86)\SIEMENS\SIMATIC.NET\SimNetCom;C:\Program Files (x86)\Siemens\Automation\SCADA-RT_V11\WinCC\Bin;C:\Program                           
+           Files\Common Files\Siemens\Automation\Simatic OAM\bin;C:\Program Files (x86)\Common Files\Siemens\Bin;C:\Program Files (x86)\Common                                      
+           Files\Siemens\CommonArchiving;C:\Program Files (x86)\Common Files\Siemens\ACE\Bin;C:\Program Files (x86)\Common                                                          
+           Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\Open                  
+           SSH\;C:\Program Files                                                                                                                                                    
+           (x86)\Mitov\Visuino;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:                  
+           \Program Files\MATLAB\R2024a\runtime\win64;C:\Program Files\MATLAB\R2024a\bin;C:\Program Files\MATLAB\R2022b\runtime\win64;C:\Program                                    
+           Files\MATLAB\R2022b\bin;C:\Program Files (x86)\IVI Foundation\VISA\WinNT\Bin\;C:\Program Files\IVI Foundation\VISA\Win64\Bin\;C:\Program Files                           
+           (x86)\IVI Foundation\VISA\WinNT\Bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Program Files (x86)\Microsoft                     
+           SQL Server\Client SDK\ODBC\110\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL                              
+           Server\120\DTS\Binn\;C:\Program Files (x86)\Siemens\Automation\SCADA-RT_V11\WinCC\Interfaces;C:\Program Files (x86)\Common Files\Siemens\;C:\Program                     
+           Files (x86)\Common Files\Siemens\Interfaces;C:\Program Files (x86)\Common Files\Siemens\ACE\Interfaces;C:\Program Files (x86)\Microsoft SQL                              
+           Server\120\Tools\Binn\ManagementStudio\;C:\Program                                                                                                                       
+           Files\Git\cmd;C:\msys64\ucrt64\bin;C:\Users\elexa\AppData\Local\Microsoft\WindowsApps;C:\Users\elexa\AppData\Local\Programs\Microsoft VS                                 
+           Code\bin;C:\Users\elexa\.dotnet\tools;C:\Program                                                                                                                         
+           Files\Processing\;C:\msys64\ucrt64\bin;C:\Users\elexa\AppData\Local\Python\bin;C:\Users\elexa\AppData\Local\Programs\Ollama;c:\Users\elexa\AppData\Roam                  
+           ing\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\elexa\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim                                    
+           >>>     VIRTUAL_ENV=C:\dev\uzavierkaV1\.briefcase\uzavierka\venv-dev.cp314-win_amd64                                                                    subprocess.py:845
+           ===========================================================================                                                                                    run.py:175
+           Traceback (most recent call last):                                                                                                                      subprocess.py:196
+             File "<frozen runpy>", line 151, in _get_module_details                                                                                               subprocess.py:196
+             File "<frozen runpy>", line 145, in _get_module_details                                                                                               subprocess.py:196
+           ImportError: No module named uzavierka.__main__                                                                                                         subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           During handling of the above exception, another exception occurred:                                                                                     subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           Traceback (most recent call last):                                                                                                                      subprocess.py:196
+             File "<string>", line 1, in <module>                                                                                                                  subprocess.py:196
+               import runpy, sys;sys.path.pop(0);sys.argv.extend([]);runpy.run_module("uzavierka", run_name="__main__", alter_sys=True)                            subprocess.py:196
+                                                                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^                            subprocess.py:196
+             File "<frozen runpy>", line 227, in run_module                                                                                                        subprocess.py:196
+             File "<frozen runpy>", line 155, in _get_module_details                                                                                               subprocess.py:196
+           ImportError: No module named uzavierka.__main__; 'uzavierka' is a package and cannot be directly executed                                               subprocess.py:196
+                                                                                                                                                                      __main__.py:42
+           Problem running app uzavierka (return code 1).                                                                                                             __main__.py:43
+           Saving log... started                                                                                                                                      console.py:566
+
+Main thread traceback:
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ C:\dev\uzavierkaV1\.venv\Lib\site-packages\briefcase\__main__.py:27 in main                                                                                                      │
+│                                                                                                                                                                                  │
+│   24 │   │   │   Path.cwd() / "pyproject.toml",                                                                                                                                  │
+│   25 │   │   │   overrides=overrides,                                                                                                                                            │
+│   26 │   │   )                                                                                                                                                                   │
+│ ❱ 27 │   │   command(**options)                                                                                                                                                  │
+│   28 │   except HelpText as e:                                                                                                                                                   │
+│   29 │   │   console.info()                                                                                                                                                      │
+│   30 │   │   console.info(str(e))                                                                                                                                                │
+│                                                                                                                                                                                  │
+│ ╭───────────────────────────────────────────────────────────────── locals ──────────────────────────────────────────────────────────────────╮                                    │
+│ │       command = <briefcase.platforms.windows.app.WindowsAppDevCommand object at 0x0000029662B8A3C0>                                       │                                    │
+│ │       console = <briefcase.console.Console object at 0x0000029662B88AD0>                                                                  │                                    │
+│ │             e = BriefcaseCommandError('Problem running app uzavierka (return code 1).')                                                   │                                    │
+│ │ extra_cmdline = ['--log']                                                                                                                 │                                    │
+│ │       options = {'appname': None, 'update_requirements': False, 'isolated': True, 'run_app': True, 'test_mode': False, 'passthrough': []} │                                    │
+│ │     overrides = {}                                                                                                                        │                                    │
+│ │        result = 200                                                                                                                       │                                    │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                    │
+│                                                                                                                                                                                  │
+│ C:\dev\uzavierkaV1\.venv\Lib\site-packages\briefcase\commands\dev.py:344 in __call__                                                                                             │
+│                                                                                                                                                                                  │
+│   341 │   │   │   │   )                                                                                                                                                          │
+│   342 │   │   │   else:                                                                                                                                                          │
+│   343 │   │   │   │   self.console.info("Starting in dev mode...", prefix=app.app_name)                                                                                          │
+│ ❱ 344 │   │   │   return self.run_dev_app(                                                                                                                                       │
+│   345 │   │   │   │   app,                                                                                                                                                       │
+│   346 │   │   │   │   env=self.get_environment(app),                                                                                                                             │
+│   347 │   │   │   │   venv=venv,                                                                                                                                                 │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────────────── locals ───────────────────────────────────────────────────────────╮                                                  │
+│ │                 app = <sk.elextronic.uzavierka v0.1.0 FinalizedAppConfig>                                                   │                                                  │
+│ │             appname = None                                                                                                  │                                                  │
+│ │             created = False                                                                                                 │                                                  │
+│ │    default_app_name = None                                                                                                  │                                                  │
+│ │         env_manager = 'venv'                                                                                                │                                                  │
+│ │           finalized = {'uzavierka': <sk.elextronic.uzavierka v0.1.0 FinalizedAppConfig>}                                    │                                                  │
+│ │            isolated = True                                                                                                  │                                                  │
+│ │             options = {}                                                                                                    │                                                  │
+│ │         passthrough = []                                                                                                    │                                                  │
+│ │             run_app = True                                                                                                  │                                                  │
+│ │                self = <briefcase.platforms.windows.app.WindowsAppDevCommand object at 0x0000029662B8A3C0>                   │                                                  │
+│ │           test_mode = False                                                                                                 │                                                  │
+│ │ update_requirements = False                                                                                                 │                                                  │
+│ │                venv = <briefcase.integrations.virtual_environment.venv.VenvVirtualEnvironment object at 0x0000029662B8B4D0> │                                                  │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                  │
+│                                                                                                                                                                                  │
+│ C:\dev\uzavierkaV1\.venv\Lib\site-packages\briefcase\commands\dev.py:188 in run_dev_app                                                                                          │
+│                                                                                                                                                                                  │
+│   185 │   │   │   )                                                                                                                                                              │
+│   186 │   │   │                                                                                                                                                                  │
+│   187 │   │   │   # Start streaming logs for the app.                                                                                                                            │
+│ ❱ 188 │   │   │   self._stream_app_logs(                                                                                                                                         │
+│   189 │   │   │   │   app,                                                                                                                                                       │
+│   190 │   │   │   │   popen=app_popen,                                                                                                                                           │
+│   191 │   │   │   │   clean_output=False,                                                                                                                                        │
+│                                                                                                                                                                                  │
+│ ╭──────────────────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────────────────╮              │
+│ │         app = <sk.elextronic.uzavierka v0.1.0 FinalizedAppConfig>                                                                                               │              │
+│ │   app_popen = <Popen: returncode: 1 args: ['C:\\dev\\uzavierkaV1\\.briefcase\\uzavierka\\v...>                                                                  │              │
+│ │     cmdline = ['C:\\dev\\uzavierkaV1\\.venv\\Scripts\\python.exe', '-c', 'import runpy, sys;sys.path.pop(0);sys.argv.extend([]);runpy.run_module("uzavierk'+40] │              │
+│ │         env = {'PYTHONPATH': 'C:\\dev\\uzavierkaV1\\src', 'PYTHONMALLOC': 'default', 'PYTHONUNBUFFERED': '1', 'PYTHONDEVMODE': '1', 'PYTHONUTF8': '1'}          │              │
+│ │     env_key = 'PYTHONUTF8'                                                                                                                                      │              │
+│ │   env_value = '1'                                                                                                                                               │              │
+│ │ main_module = 'uzavierka'                                                                                                                                       │              │
+│ │     options = {}                                                                                                                                                │              │
+│ │ passthrough = []                                                                                                                                                │              │
+│ │        self = <briefcase.platforms.windows.app.WindowsAppDevCommand object at 0x0000029662B8A3C0>                                                               │              │
+│ │        venv = <briefcase.integrations.virtual_environment.venv.VenvVirtualEnvironment object at 0x0000029662B8B4D0>                                             │              │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯              │
+│                                                                                                                                                                                  │
+│ C:\dev\uzavierkaV1\.venv\Lib\site-packages\briefcase\commands\run.py:212 in _stream_app_logs                                                                                     │
+│                                                                                                                                                                                  │
+│   209 │   │   │   │   # If we're monitoring an actual app (not just a log stream),                                                                                               │
+│   210 │   │   │   │   # and the app didn't exit cleanly, surface the error to the user.                                                                                          │
+│   211 │   │   │   │   if (status_code := popen.poll()) != 0:                                                                                                                     │
+│ ❱ 212 │   │   │   │   │   raise BriefcaseCommandError(                                                                                                                           │
+│   213 │   │   │   │   │   │   f"Problem running app {app.app_name} "                                                                                                             │
+│   214 │   │   │   │   │   │   f"(return code {status_code})."                                                                                                                    │
+│   215 │   │   │   │   │   )                                                                                                                                                      │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────── locals ──────────────────────────────────────────────╮                                                                           │
+│ │          app = <sk.elextronic.uzavierka v0.1.0 FinalizedAppConfig>                                 │                                                                           │
+│ │ clean_filter = None                                                                                │                                                                           │
+│ │ clean_output = False                                                                               │                                                                           │
+│ │   log_filter = <briefcase.commands.run.LogFilter object at 0x0000029662B8B620>                     │                                                                           │
+│ │   log_stream = False                                                                               │                                                                           │
+│ │        popen = <Popen: returncode: 1 args: ['C:\\dev\\uzavierkaV1\\.briefcase\\uzavierka\\v...>    │                                                                           │
+│ │         self = <briefcase.platforms.windows.app.WindowsAppDevCommand object at 0x0000029662B8A3C0> │                                                                           │
+│ │  status_code = 1                                                                                   │                                                                           │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+BriefcaseCommandError: Problem running app uzavierka (return code 1).
